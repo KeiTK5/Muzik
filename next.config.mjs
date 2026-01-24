@@ -1,8 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     output: "export",
-    basePath: "/muzik",
-    assetPrefix: "/muzik/",
+    basePath: "/Muzik",
+    assetPrefix: "/Muzik/",
 };
 
 export default nextConfig;
