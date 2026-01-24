@@ -1,0 +1,104 @@
+.playbar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+    color: #859299;
+    background: black;
+}
+
+.playbar .avatar,
+.task {
+    flex: 1;
+}
+
+.avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    color: white;
+}
+
+.avatar img {
+    max-width: 64px;
+    max-height: 64px;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.info-tracking{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 13px;
+}
+
+.artist{
+    font-size: 12px;
+    color: #a6afb4;
+}
+
+.play-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex: 7;
+    padding: 16px 24px 12px 24px;
+}
+
+.play-box .time {
+    width: 50%;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.buttons .play span svg {
+    font-size: 32px;
+    color: white;
+}
+
+.buttons div {
+    padding: 0 8px;
+    cursor: pointer;
+}
+
+.buttons div span svg {
+    font-size: 22px;
+}
+
+.task,
+.volume {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+input[type="range"] {
+    padding: 0;
+    width: 100%;
+    height: 20px;
+    cursor: pointer;
+}
+
+.evernight {
+    position: fixed;
+    right: 0;
+    bottom: 100px;
+    height: 160px;
+}

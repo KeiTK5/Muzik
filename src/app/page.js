@@ -1,5 +1,14 @@
 "use client";
 
+import { Layout } from "antd";
+import Header from "@components/HeaderBar";
+
+import TrackList from "@components/TrackList";
+
 export default function Home() {
-    return <h1>Home OKkkkk</h1>;
+    return (
+        <div className="content">
+            <TrackList />
+        </div>
+    );
 }
